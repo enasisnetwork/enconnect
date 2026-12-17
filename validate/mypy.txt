@@ -1,5 +1,4 @@
 >>> make mypy
   ● Executing mypy in enconnect..
-    DONE
-  ● Executing mypy in sphinx..
-    DONE
+enconnect/reddit/reddit.py:139: error: Returning Any from function declared to return "str"  [no-any-return]
+enconnect/reddit/reddit.py:183: error: Returning Any from function declared to return "str"  [no-any-return]
